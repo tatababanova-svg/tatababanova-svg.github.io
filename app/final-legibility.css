@@ -110,7 +110,7 @@
 .approved-modern .ea-footer-message :is(p,strong) {font-size:1.37rem !important;color:#eff8f0 !important;line-height:1.65;}
 .approved-modern .ea-footer-name {font-size:1.63rem !important;}
 .approved-modern .approved-contact-action {background:rgba(255,255,255,.06) !important;color:#fff !important;}
-.approved-modern .approved-contact-details {grid-template-columns:repeat(4,minmax(0,1fr));}
+.approved-modern .approved-contact-details {grid-template-columns:repeat(2,minmax(0,1fr));}
 .approved-modern .approved-contact-details :is(span,p) {font-size:1.14rem !important;}
 .approved-modern .approved-contact-details a {font-size:1.22rem !important;}
 .approved-modern .ea-footer-links a {font-size:1.14rem;}
