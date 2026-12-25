@@ -77,7 +77,6 @@ function HeroSection() {
           <h1 id="approved-hero-title" data-hero-motion>{withoutTrailingPeriod(hero.title)}</h1>
           <p className="approved-hero-lead" data-hero-motion>{hero.lead}</p>
           <p className="approved-hero-statement" data-hero-motion>{hero.statement}</p>
-          <p className="approved-hero-location" data-hero-motion>{hero.location}</p>
           <div className="approved-hero-actions" data-hero-motion>
             <a className="approved-button approved-button-primary" href="#cases" data-analytics-event="hero_cases">
               {hero.primaryCta}
@@ -372,17 +371,12 @@ function ContactSection() {
           <span>Почта</span>
           <a href={contact.emailHref} data-analytics-event="contact_email">{contact.email}</a>
         </div>
-        <div>
-          <span>Формат работы</span>
-          <p>{contact.location}</p>
-        </div>
       </address>
 
       <div className="approved-footer-end ea-footer-end">
         <span>© 2026 · Татьяна Бабанова</span>
         <nav aria-label="Навигация в подвале" className="ea-footer-links">
           <a href="#cases">Кейсы бизнес-ассистента</a>
-          <a href="/projects/">Проекты</a>
           <a href="#top">Наверх ↑</a>
         </nav>
       </div>
@@ -442,9 +436,6 @@ function ProjectsTeaserSection() {
           </article>
         ))}
       </div>
-      <a className="ea-project-link" href={projectsTeaser.href}>
-        {projectsTeaser.cta}<span aria-hidden="true">↗</span>
-      </a>
     </section>
   );
 }
