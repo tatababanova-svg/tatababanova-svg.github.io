@@ -77,7 +77,6 @@ export default function ResumePage() {
               <p className="resume-title">Executive Assistant</p>
               <p className="resume-summary">Самостоятельно решаю рабочие и личные вопросы собственника, организую исполнителей, контролирую поручения и улучшаю бизнес-процессы.</p>
               <div className="resume-contact-list">
-                <span>Казань · гибрид · удалённо по России · готова к командировкам</span>
                 <a href="tel:+79867233155">+7 (986) 723-31-55 ↗</a>
                 <a href="mailto:babanova595@gmail.com">babanova595@gmail.com ↗</a>
                 <a href="https://t.me/taninnik" target="_blank" rel="noreferrer">Telegram: @taninnik ↗</a>
