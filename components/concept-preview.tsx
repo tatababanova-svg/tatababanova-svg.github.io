@@ -411,7 +411,6 @@ function ContactSection() {
       <div className="contact-copy">
         <h2 id="contacts-title">{contacts.title}</h2>
         <p>{contacts.text}</p>
-        <span>{contacts.format}</span>
       </div>
       <div className="contact-links">
         <a className="contact-link contact-link-primary" href={contacts.telegramHref} data-analytics-event="contact_telegram"><span>Telegram</span><strong>{contacts.telegram}</strong><b aria-hidden="true">↗</b></a>
