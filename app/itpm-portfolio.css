@@ -346,3 +346,19 @@
     animation-iteration-count: 1 !important;
   }
 }
+
+
+/* Contact tiles: each contact card spans the full available footer width. */
+.approved-modern .approved-contact > .approved-contact-details {
+  display: grid !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  grid-column: 1 / -1 !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+.approved-modern .approved-contact > .approved-contact-details > div {
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
