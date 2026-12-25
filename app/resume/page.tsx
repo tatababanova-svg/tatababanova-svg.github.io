@@ -151,7 +151,7 @@ export default function ResumePage() {
       </main>
       <footer className="resume-footer">
         <div className="proj-container">
-          <div><strong>Татьяна Бабанова</strong><span>Executive Assistant · Казань · гибрид · удалённо по России · готова к командировкам</span></div>
+          <div><strong>Татьяна Бабанова</strong></div>
           <nav aria-label="Ссылки из резюме"><a href="/">Главная</a><a href="/projects/">Проекты</a><a href="https://t.me/taninnik" target="_blank" rel="noreferrer">Telegram ↗</a></nav>
         </div>
       </footer>
