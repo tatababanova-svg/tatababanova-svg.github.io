@@ -461,9 +461,8 @@ export function ConceptPreview({ concept, polish, motion, release = false }: { c
 
             {release ? <div className="hero-proofs" aria-label="Масштаб проектов">
               {profile.hero.proofs.map((proof) => <span key={proof.label}><strong>{proof.value}</strong><small>{proof.label}</small></span>)}
-            </div> : <div className="hero-meta" aria-label="Опыт и формат работы">
+            </div> : <div className="hero-meta" aria-label="Контекст проекта">
               <span>{profile.hero.context}</span>
-              <span>{profile.hero.format}</span>
             </div>}
             <div className="hero-actions">
               <a className="button button-primary" href="#cases" data-analytics-event="hero_cases"><span>{profile.hero.primaryCta}</span><b aria-hidden="true">↘</b></a>
